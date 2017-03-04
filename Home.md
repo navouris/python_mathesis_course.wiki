@@ -13,7 +13,7 @@
 ***
 
 ## Ενότητα 2. Εντολές ελέγχου ροής προγράμματος
-[7]. Δομή απόφασης if elif else<br>
+[7]. [Δομή απόφασης if elif else](https://github.com/navouris/python_mathesis_course/wiki/7.-%CE%94%CE%BF%CE%BC%CE%AE-%CE%B1%CF%80%CF%8C%CF%86%CE%B1%CF%83%CE%B7%CF%82-if)<br>
 [8]. Δομή επανάληψης for<br>
 [9]. Δομή επανάληψης while<br>
 [10]. Συνοπτικές λίστες list comprehension<br>
